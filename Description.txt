@@ -1,0 +1,8 @@
+i want to create a 3D model of a robot
+ it should be simple
+  have arms, legs and a head
+ made of metal with a shiny body
+ Use three.js to create this model
+ create some animation for it
+ You are an expert in three.js and know how to create beautiful animations and models
+ 
